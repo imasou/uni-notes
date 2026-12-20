@@ -1,0 +1,9 @@
+{
+  "collapse-filter": false,
+  "colorGroups": [
+    {"query": "path:\"Year 2/Modules/Maths/01 Weeks\"", "color": {"a": 1, "rgb": 14701138}},
+    {"query": "path:\"Year 2/Modules/Maths/02 Topics/ODEs\" OR path:\"Year 2/Modules/Maths/02 Topics/Laplace\" OR path:\"Year 2/Modules/Maths/02 Topics/Numerical Methods\" OR path:\"Year 2/Modules/Maths/02 Topics/PDEs\"", "color": {"a": 1, "rgb": 5431378}},
+    {"query": "path:\"Year 2/Modules/Maths/02 Topics/Probability\" OR path:\"Year 2/Modules/Maths/02 Topics/Statistics\"", "color": {"a": 1, "rgb": 5419488}},
+    {"query": "path:\"Year 2/Modules/Maths/04 Exam Prep\"", "color": {"a": 1, "rgb": 14725458}}
+  ]
+}

@@ -1,0 +1,18 @@
+# Obsidian: per-device state and installed plugins/themes
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/hotkeys.json
+.trash/
+
+# Source material (lecture slides, workbooks, formula sheets).
+# These are copyrighted course materials and are kept locally only.
+*.pdf
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
