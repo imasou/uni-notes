@@ -10,19 +10,15 @@ An [Obsidian](https://obsidian.md) vault of university study notes, organised by
 └── Year 2/
     ├── Year 2.md                  Year index
     └── Modules/
-        └── Maths/                 Engineering Mathematics 2
-            ├── 00 Home.md         Module home: course map, weekly schedule, topic index
-            ├── 01 Weeks/          One note per teaching week
-            ├── 02 Topics/         One note per concept, grouped by area
-            │   ├── ODEs/
-            │   ├── Laplace/
-            │   ├── Numerical Methods/
-            │   ├── PDEs/
-            │   ├── Probability/
-            │   └── Statistics/
-            ├── 03 Formula Sheets/ Summaries of the exam formula sheets and tables
-            ├── 04 Exam Prep/      Exam structure, checklist and worked solutions
-            └── 05 Sources/        Index of source workbooks and slide decks
+        ├── Maths/                 Engineering Mathematics 2
+        │   ├── 00 Home.md         Module home: course map, weekly schedule, topic index
+        │   ├── 01 Weeks/          One note per teaching week
+        │   ├── 02 Topics/         One note per concept, grouped by area
+        │   ├── 03 Formula Sheets/ Summaries of the exam formula sheets and tables
+        │   ├── 04 Exam Prep/      Exam structure, checklist and worked solutions
+        │   └── 05 Sources/        Index of source workbooks and slide decks
+        ├── Fluid Mechanics/       Engineering Fluid Mechanics (same layout)
+        └── Strength of Materials/ Principles and Applications of Strength of Materials (same layout)
 ```
 
 Topic folders each contain a map-of-content note (`… MOC.md`) that links the notes in that area.
@@ -32,18 +28,26 @@ Topic folders each contain a map-of-content note (`… MOC.md`) that links the n
 - **Part 1, differential equations:** first- and second-order ODEs, Laplace transforms (step and delta functions, convolution, transfer functions), numerical methods (Euler, trapezium), PDEs (heat, wave and Laplace's equations, separation of variables).
 - **Part 2, probability and statistics:** probability rules and Bayes' theorem, discrete and continuous random variables, Binomial, Poisson, Exponential and Normal distributions, the central limit theorem, confidence intervals, acceptance sampling and reliability.
 
+## Fluid Mechanics (Year 2) contents
+
+Fluid statics and the standard atmosphere, Bernoulli and force–momentum, potential flow and lift, flow measurement, dimensional analysis and similarity, Navier–Stokes and energy equations, boundary layers and drag, Couette and Poiseuille flow, and compressible flow.
+
+## Strength of Materials (Year 2) contents
+
+Stress, strain and Hooke's law, plane stress and strain transformation, tension and compression (indeterminate, thermal, impact and plastic behaviour, thin-walled vessels), torsion, bending and beam deflection, buckling, and triaxial stress.
+
 ## Using the vault
 
 1. Clone the repository.
 2. In Obsidian, choose **Open folder as vault** and select the repository root.
-3. Start from `Year 2/Year 2.md` or `Year 2/Modules/Maths/00 Home.md`.
+3. Start from `Year 2/Year 2.md`, which links to each module's home note.
 
 Notes use Obsidian-flavoured Markdown: `[[wiki-links]]`, callouts, LaTeX maths (`$…$`, `$$…$$`) and Mermaid diagrams. They also render on GitHub, although wiki-links are not clickable there.
 
 ## Source PDFs
 
-Lecture slides, HELM workbooks and formula sheets are copyrighted course materials, so they are excluded from the repository (`*.pdf` in `.gitignore`). Notes still link to them by file name. To restore those links locally, place the PDFs in `Year 2/Modules/Maths/05 Sources/` (any subfolder works, as Obsidian resolves links by file name).
+Lecture slides, HELM workbooks and formula sheets are copyrighted course materials, so they are excluded from the repository (`*.pdf` in `.gitignore`). Notes still link to them by file name. To restore those links locally, place the PDFs in the module's `05 Sources/` folder (any subfolder works, as Obsidian resolves links by file name). The source index notes for Fluid Mechanics and Strength of Materials list the file names their links expect.
 
 ## Adding a module or year
 
-Create `Year N/Modules/<Module>/` with its own home note, and list it in the year's index note.
+Create `Year N/Modules/<Module>/` with its own home note, and list it in the year's index note. Note names must be unique across the vault, so prefix generic ones with the module (for example `Fluids Exam Checklist`).
