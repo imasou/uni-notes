@@ -39,4 +39,4 @@ $$\boxed{v\left(\tfrac\ell2\right)=-\frac{5w\ell^4}{384EI}},\qquad\text{end slop
 With $x$ from the wall, $M=-F(\ell-x)$ and $v(0)=v'(0)=0$:
 $$v(\ell)=-\frac{F\ell^3}{3EI},\qquad v'(\ell)=-\frac{F\ell^2}{2EI}$$
 
-Related: [[Superposition and Standard Deflections]], [[Castigliano's Theorem]]; Maths: [[Second-Order Linear ODEs]]
+Related: [[Superposition and Standard Deflections]], [[Castigliano's Theorem]]; Mathematics 2: [[Second-Order Linear ODEs]]

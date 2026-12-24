@@ -1,10 +1,10 @@
 {
   "collapse-filter": false,
   "colorGroups": [
-    {"query": "path:\"Year 2/Modules/Maths/01 Weeks\"", "color": {"a": 1, "rgb": 14701138}},
-    {"query": "path:\"Year 2/Modules/Maths/02 Topics/ODEs\" OR path:\"Year 2/Modules/Maths/02 Topics/Laplace\" OR path:\"Year 2/Modules/Maths/02 Topics/Numerical Methods\" OR path:\"Year 2/Modules/Maths/02 Topics/PDEs\"", "color": {"a": 1, "rgb": 5431378}},
-    {"query": "path:\"Year 2/Modules/Maths/02 Topics/Probability\" OR path:\"Year 2/Modules/Maths/02 Topics/Statistics\"", "color": {"a": 1, "rgb": 5419488}},
-    {"query": "path:\"Year 2/Modules/Maths/04 Exam Prep\"", "color": {"a": 1, "rgb": 14725458}},
+    {"query": "path:\"Year 2/Modules/Mathematics 2/01 Weeks\"", "color": {"a": 1, "rgb": 14701138}},
+    {"query": "path:\"Year 2/Modules/Mathematics 2/02 Topics/ODEs\" OR path:\"Year 2/Modules/Mathematics 2/02 Topics/Laplace\" OR path:\"Year 2/Modules/Mathematics 2/02 Topics/Numerical Methods\" OR path:\"Year 2/Modules/Mathematics 2/02 Topics/PDEs\"", "color": {"a": 1, "rgb": 5431378}},
+    {"query": "path:\"Year 2/Modules/Mathematics 2/02 Topics/Probability\" OR path:\"Year 2/Modules/Mathematics 2/02 Topics/Statistics\"", "color": {"a": 1, "rgb": 5419488}},
+    {"query": "path:\"Year 2/Modules/Mathematics 2/04 Exam Prep\"", "color": {"a": 1, "rgb": 14725458}},
     {"query": "path:\"Year 2/Modules/Fluid Mechanics/01 Weeks\" OR path:\"Year 2/Modules/Strength of Materials/01 Weeks\"", "color": {"a": 1, "rgb": 14701138}},
     {"query": "path:\"Year 2/Modules/Fluid Mechanics/02 Topics\" OR path:\"Year 2/Modules/Strength of Materials/02 Topics\"", "color": {"a": 1, "rgb": 5431378}},
     {"query": "path:\"Year 2/Modules/Fluid Mechanics/04 Exam Prep\" OR path:\"Year 2/Modules/Strength of Materials/04 Exam Prep\"", "color": {"a": 1, "rgb": 14725458}}

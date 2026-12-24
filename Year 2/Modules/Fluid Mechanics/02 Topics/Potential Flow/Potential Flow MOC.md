@@ -28,4 +28,4 @@ flowchart LR
 > [!tip] The whole topic in one line
 > $\psi$ and $\phi$ both satisfy Laplace's equation, which is linear, so simple flows can be added to make complicated ones.
 
-Maths link: [[Laplace's Equation]] in the Maths module.
+Maths link: [[Laplace's Equation]] in the Mathematics 2 module.

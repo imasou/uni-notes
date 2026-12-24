@@ -26,4 +26,4 @@ Laplace's equation is **linear**, so the sum of two solutions is also a solution
 > [!example] Find $\phi$ for $u=2y,\ v=2x$
 > $\partial\phi/\partial x=2y\Rightarrow\phi=2xy+f(y)$. Then $\partial\phi/\partial y=2x+f'(y)=2x\Rightarrow f=$ const. So $\phi=2xy$. Similarly $\psi=y^2-x^2$.
 
-Related: [[Stream Function]], [[Elementary Flows]], [[Laplace's Equation]] (Maths)
+Related: [[Stream Function]], [[Elementary Flows]], [[Laplace's Equation]] (Mathematics 2)
