@@ -27,4 +27,4 @@ $P_{cr}$ depends on $E$, $I$ and $\ell$, but **not on yield strength**. A strong
 > [!example] By hand
 > A steel rod 6 mm in diameter and 1 m long has $I=63.6$ mm⁴, so $P_{cr}=\boxed{126\text{ N}}$, about 13 kg. A real rod gives way even earlier because it is never perfectly straight. In tension the same rod holds about 7 kN.
 
-Related: [[Buckling Length and End Conditions]]; Maths: [[Second-Order Linear ODEs]]
+Related: [[Buckling Length and End Conditions]]; Mathematics 2: [[Second-Order Linear ODEs]]

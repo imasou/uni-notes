@@ -10,8 +10,8 @@ An [Obsidian](https://obsidian.md) vault of university study notes, organised by
 └── Year 2/
     ├── Year 2.md                  Year index
     └── Modules/
-        ├── Maths/                 Engineering Mathematics 2
-        │   ├── 00 Home.md         Module home: course map, weekly schedule, topic index
+        ├── Mathematics 2/         Engineering Mathematics 2
+        │   ├── 00 … Home.md       Module home: course map, weekly schedule, topic index
         │   ├── 01 Weeks/          One note per teaching week
         │   ├── 02 Topics/         One note per concept, grouped by area
         │   ├── 03 Formula Sheets/ Summaries of the exam formula sheets and tables
@@ -23,7 +23,7 @@ An [Obsidian](https://obsidian.md) vault of university study notes, organised by
 
 Topic folders each contain a map-of-content note (`… MOC.md`) that links the notes in that area.
 
-## Maths (Year 2) contents
+## Mathematics 2 (Year 2) contents
 
 - **Part 1, differential equations:** first- and second-order ODEs, Laplace transforms (step and delta functions, convolution, transfer functions), numerical methods (Euler, trapezium), PDEs (heat, wave and Laplace's equations, separation of variables).
 - **Part 2, probability and statistics:** probability rules and Bayes' theorem, discrete and continuous random variables, Binomial, Poisson, Exponential and Normal distributions, the central limit theorem, confidence intervals, acceptance sampling and reliability.
@@ -46,7 +46,7 @@ Notes use Obsidian-flavoured Markdown: `[[wiki-links]]`, callouts, LaTeX maths (
 
 ## Source PDFs
 
-Lecture slides, HELM workbooks and formula sheets are copyrighted course materials, so they are excluded from the repository (`*.pdf` in `.gitignore`). Notes still link to them by file name. To restore those links locally, place the PDFs in the module's `05 Sources/` folder (any subfolder works, as Obsidian resolves links by file name). The source index notes for Fluid Mechanics and Strength of Materials list the file names their links expect.
+Lecture slides, HELM workbooks and formula sheets are copyrighted course materials, so they are excluded from the repository (`*.pdf` in `.gitignore`). Notes still link to them by file name. To restore those links locally, place the PDFs in the module's `05 Sources/` folder (any subfolder works, as Obsidian resolves links by file name). Each module's sources note lists or points to the file names its links expect.
 
 ## Adding a module or year
 
