@@ -1,11 +1,11 @@
 ---
 tags: [som, fundamentals, definitions, exam]
-part: 1
+week: 2
 aliases: [Stress-strain curve, Yield strength, Allowable stress, Factor of safety]
 ---
 # Tensile test and factor of safety
 
-Part of [[SoM Fundamentals MOC]] · [[SoM Part 01 - Fundamentals]] · L3
+Part of [[SoM Fundamentals MOC]] · [[SoM Week 02 - Strain and Principal Stresses]] · L3
 
 ## Stress–strain curve of mild steel
 | Stage | What happens |

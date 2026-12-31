@@ -1,11 +1,11 @@
 ---
 tags: [som, torsion, method, exam]
-part: 4
+week: 6
 aliases: [Shaft power, Shaft design]
 ---
 # Power transmission
 
-Part of [[Torsion MOC]] · [[SoM Part 04 - Torsion]] · L15
+Part of [[Torsion MOC]] · [[SoM Week 06 - Power, Shafts and Beam Diagrams]] · L15
 
 > [!key]
 > $$P=T\omega,\qquad\omega=\frac{2\pi N}{60},\qquad T=\frac{30P}{\pi N}$$

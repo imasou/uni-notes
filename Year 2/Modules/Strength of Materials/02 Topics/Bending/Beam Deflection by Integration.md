@@ -1,11 +1,11 @@
 ---
 tags: [som, bending, deflection, method, exam]
-part: 5
+week: 7
 aliases: [Deflection curve, Direct integration, Beam equation]
 ---
 # Beam deflection by integration
 
-Part of [[Bending MOC]] · [[SoM Part 05 - Bending]] · L22
+Part of [[Bending MOC]] · [[SoM Week 07 - Bending Stress and Deflection]] · L22
 
 > [!key]
 > $$\frac{d^2v}{dx^2}=\frac{M(x)}{EI}\ \longrightarrow\ \text{slope}\ \frac{dv}{dx}\ \longrightarrow\ \text{deflection}\ v$$

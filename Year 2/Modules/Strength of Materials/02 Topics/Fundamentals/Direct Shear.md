@@ -1,11 +1,11 @@
 ---
 tags: [som, fundamentals, method, exam]
-part: 1
+week: 1
 aliases: [Single shear, Double shear, Average shear stress]
 ---
 # Direct shear
 
-Part of [[SoM Fundamentals MOC]] · [[SoM Part 01 - Fundamentals]] · L2
+Part of [[SoM Fundamentals MOC]] · [[SoM Week 01 - Forces and Stress]] · L2
 
 > [!key] Average shear stress in a connection
 > $$\tau_m=\frac V{A_s}$$

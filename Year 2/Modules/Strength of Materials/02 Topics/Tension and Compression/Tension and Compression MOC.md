@@ -5,7 +5,7 @@ tags: [moc, som-y2, axial]
 
 ← [[00 Strength of Materials Home]]
 
-Lectures: [[SoM Part 03 - Tension and Compression]]
+Weeks: [[SoM Week 03 - Strain Gauges and Axial Bars]] · [[SoM Week 04 - Indeterminate Bars and Impact]] · [[SoM Week 05 - Limit Load, Vessels and Torsion]]
 
 ```mermaid
 flowchart TD

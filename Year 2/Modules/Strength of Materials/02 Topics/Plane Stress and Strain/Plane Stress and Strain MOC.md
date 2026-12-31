@@ -5,7 +5,7 @@ tags: [moc, som-y2, plane-stress]
 
 ← [[00 Strength of Materials Home]]
 
-Lectures: [[SoM Part 02 - Plane Stress and Strain]]
+Weeks: [[SoM Week 02 - Strain and Principal Stresses]] · [[SoM Week 03 - Strain Gauges and Axial Bars]]
 
 ```mermaid
 flowchart TD

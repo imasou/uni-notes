@@ -1,11 +1,11 @@
 ---
 tags: [som, axial, indeterminate, method, exam]
-part: 3
+week: 4
 aliases: [Statically indeterminate, Compatibility, Composite bar]
 ---
 # Statically indeterminate bars
 
-Part of [[Tension and Compression MOC]] · [[SoM Part 03 - Tension and Compression]] · L9
+Part of [[Tension and Compression MOC]] · [[SoM Week 04 - Indeterminate Bars and Impact]] · L9
 
 > [!key] Three ingredients, every time
 > 1. **Equilibrium:** not enough equations on its own.

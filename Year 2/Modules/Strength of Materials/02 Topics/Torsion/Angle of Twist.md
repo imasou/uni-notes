@@ -1,11 +1,11 @@
 ---
 tags: [som, torsion, method, exam]
-part: 4
+week: 5
 aliases: [Twist angle, Torsional rigidity, Stepped shaft]
 ---
 # Angle of twist
 
-Part of [[Torsion MOC]] · [[SoM Part 04 - Torsion]] · L15
+Part of [[Torsion MOC]] · [[SoM Week 05 - Limit Load, Vessels and Torsion]] · L15
 
 > [!key] Same pattern as $N\ell/EA$
 > $$\theta=\frac T{GI_p},\qquad\varphi=\frac{T\ell}{GI_p},\qquad\varphi=\sum_i\frac{T_i\ell_i}{G_iI_{p,i}},\qquad\varphi=\int_0^\ell\frac{T(x)}{GI_p(x)}\,dx$$

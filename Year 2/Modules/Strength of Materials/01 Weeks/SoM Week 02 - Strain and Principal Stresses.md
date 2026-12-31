@@ -1,26 +1,24 @@
 ---
 tags: [week, som-y2]
-part: 2
+week: 2
 ---
-# Part 2 — Plane Stress and Strain
+# SoM Week 02 — Strain and Principal Stresses
 
-← [[SoM Part 01 - Fundamentals]] · Next → [[SoM Part 03 - Tension and Compression]]
+← [[SoM Week 01 - Forces and Stress]] · Next → [[SoM Week 03 - Strain Gauges and Axial Bars]]
 
 ## Lectures
 | Lecture | Content | Slides |
 |---|---|---|
+| L3 | Normal and shear strain · Hooke · tensile test · factor of safety | [[SoM L03 Strains and Hooke's Law.pdf]] |
 | L4 | Plane stress · stresses on an inclined plane | [[SoM L04 Stress Transformation.pdf]] |
 | L5 | Principal directions and stresses · maximum shear stress | [[SoM L05 Principal Stresses.pdf]] |
-| L6 | Hooke for plane stress · pure shear · link between $E$ and $G$ | [[SoM L06 Stress-Strain Relationship.pdf]] |
-| L7 | Plane strain · principal strains · rosettes | [[SoM L07 Strain Transformation.pdf]] |
 
 ## Topics covered
+- [[Strain and Hooke's Law]]: $\sigma=E\varepsilon$, $\tau=G\gamma$
+- [[Tensile Test and Factor of Safety]]: yield, ultimate and allowable stress
 - [[Stress Transformation]]: stress on a plane at $\phi$
 - [[Principal Stresses]]: largest and smallest normal stress
-- [[Maximum Shear Stress]]: 45° from the principal planes
-- [[Hooke's Law for Plane Stress]]: stress to strain and back
-- [[Strain Transformation]]: same equations with $\gamma/2$
-- [[Strain Rosettes]]: three gauges, three unknowns
+- [[Maximum Shear Stress]]: in-plane and out-of-plane
 
 ## Key takeaways
 > [!summary]

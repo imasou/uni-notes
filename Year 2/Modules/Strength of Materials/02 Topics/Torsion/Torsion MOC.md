@@ -5,7 +5,7 @@ tags: [moc, som-y2, torsion]
 
 ← [[00 Strength of Materials Home]]
 
-Lectures: [[SoM Part 04 - Torsion]]
+Weeks: [[SoM Week 05 - Limit Load, Vessels and Torsion]] · [[SoM Week 06 - Power, Shafts and Beam Diagrams]]
 
 ```mermaid
 flowchart TD

@@ -1,11 +1,11 @@
 ---
 tags: [som, axial, pressure-vessels, method, exam]
-part: 3
+week: 5
 aliases: [Hoop stress, Longitudinal stress, Thin-walled cylinder, Thin-walled sphere]
 ---
 # Thin-walled pressure vessels
 
-Part of [[Tension and Compression MOC]] · [[SoM Part 03 - Tension and Compression]] · L13
+Part of [[Tension and Compression MOC]] · [[SoM Week 05 - Limit Load, Vessels and Torsion]] · L13
 
 > [!key] Internal pressure $p$, inner radius $R_i$, thickness $t$ (thin: $t\lesssim R_i/10$)
 > | | $\sigma_1$ (hoop) | $\sigma_2$ (longitudinal) |

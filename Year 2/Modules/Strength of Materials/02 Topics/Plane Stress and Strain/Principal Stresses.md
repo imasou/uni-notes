@@ -1,11 +1,11 @@
 ---
 tags: [som, plane-stress, method, exam]
-part: 2
+week: 2
 aliases: [Principal directions, Principal stress]
 ---
 # Principal stresses
 
-Part of [[Plane Stress and Strain MOC]] · [[SoM Part 02 - Plane Stress and Strain]] · L5
+Part of [[Plane Stress and Strain MOC]] · [[SoM Week 02 - Strain and Principal Stresses]] · L5
 
 > [!key] Largest and smallest normal stress at a point
 > $$\sigma_{1,2}=\frac{\sigma_x+\sigma_y}2\pm\sqrt{\left(\frac{\sigma_x-\sigma_y}2\right)^2+\tau_{xy}^2},\qquad\tan2\phi_p=\frac{2\tau_{xy}}{\sigma_x-\sigma_y}$$

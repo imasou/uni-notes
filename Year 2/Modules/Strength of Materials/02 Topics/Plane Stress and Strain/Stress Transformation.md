@@ -1,11 +1,11 @@
 ---
 tags: [som, plane-stress, method, exam]
-part: 2
+week: 2
 aliases: [Stresses on an inclined plane, Plane stress]
 ---
 # Stress transformation
 
-Part of [[Plane Stress and Strain MOC]] · [[SoM Part 02 - Plane Stress and Strain]] · L4
+Part of [[Plane Stress and Strain MOC]] · [[SoM Week 02 - Strain and Principal Stresses]] · L4
 
 **Plane stress:** all stresses act in the $xy$ plane, so $\sigma_z=\tau_{xz}=\tau_{yz}=0$. This holds in thin plates and on any free surface.
 

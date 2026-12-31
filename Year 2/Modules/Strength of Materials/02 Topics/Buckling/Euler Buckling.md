@@ -1,11 +1,11 @@
 ---
 tags: [som, buckling, derivation, exam]
-part: 6
+week: 8
 aliases: [Critical load, Euler's formula, Buckling]
 ---
 # Euler buckling
 
-Part of [[Buckling MOC]] · [[SoM Part 06 - Buckling]] · L26
+Part of [[Buckling MOC]] · [[SoM Week 08 - Castigliano and Buckling]] · L26
 
 > [!key] Pin-ended column
 > $$P_{cr}=\frac{\pi^2EI_{min}}{\ell^2}$$

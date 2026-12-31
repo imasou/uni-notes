@@ -1,11 +1,11 @@
 ---
 tags: [som, fundamentals, statics, method]
-part: 1
+week: 1
 aliases: [Free body diagram, Reactions, Method of joints]
 ---
 # Statics review
 
-Part of [[SoM Fundamentals MOC]] · [[SoM Part 01 - Fundamentals]] · self-study guide
+Part of [[SoM Fundamentals MOC]] · [[SoM Week 01 - Forces and Stress]] · self-study guide
 
 > [!key] Equilibrium in a plane
 > $$\sum F_x=0,\qquad\sum F_y=0,\qquad\sum M_O=0$$

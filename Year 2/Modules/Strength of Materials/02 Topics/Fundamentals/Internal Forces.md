@@ -1,11 +1,11 @@
 ---
 tags: [som, fundamentals, method, exam]
-part: 1
+week: 1
 aliases: [Method of sections, Section forces]
 ---
 # Internal forces
 
-Part of [[SoM Fundamentals MOC]] · [[SoM Part 01 - Fundamentals]] · L2
+Part of [[SoM Fundamentals MOC]] · [[SoM Week 01 - Forces and Stress]] · L2
 
 > [!key] Method of sections
 > If the whole body is in equilibrium, so is every piece of it. **Cut** at the section you want, **keep** one side, **replace** the other side by its internal forces, and **balance**.

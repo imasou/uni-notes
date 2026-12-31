@@ -1,11 +1,11 @@
 ---
 tags: [som, fundamentals, method, exam]
-part: 1
+week: 2
 aliases: [Hooke's law, Young's modulus, Poisson's ratio, Shear modulus]
 ---
 # Strain and Hooke's law
 
-Part of [[SoM Fundamentals MOC]] · [[SoM Part 01 - Fundamentals]] · L3
+Part of [[SoM Fundamentals MOC]] · [[SoM Week 02 - Strain and Principal Stresses]] · L3
 
 > [!key] Definitions
 > $$\varepsilon=\frac\delta\ell,\qquad\nu=-\frac{\varepsilon_{lateral}}{\varepsilon},\qquad\sigma=E\varepsilon,\qquad\tau=G\gamma,\qquad G=\frac E{2(1+\nu)}$$

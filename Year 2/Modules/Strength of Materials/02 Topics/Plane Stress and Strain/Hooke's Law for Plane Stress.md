@@ -1,11 +1,11 @@
 ---
 tags: [som, plane-stress, method, exam]
-part: 2
+week: 3
 aliases: [Biaxial stress, Pure shear]
 ---
 # Hooke's law for plane stress
 
-Part of [[Plane Stress and Strain MOC]] · [[SoM Part 02 - Plane Stress and Strain]] · L6
+Part of [[Plane Stress and Strain MOC]] · [[SoM Week 03 - Strain Gauges and Axial Bars]] · L6
 
 > [!key] Strain from stress
 > $$\varepsilon_x=\frac{\sigma_x-\nu\sigma_y}E,\quad\varepsilon_y=\frac{\sigma_y-\nu\sigma_x}E,\quad\varepsilon_z=-\frac\nu E(\sigma_x+\sigma_y),\quad\gamma_{xy}=\frac{\tau_{xy}}G$$

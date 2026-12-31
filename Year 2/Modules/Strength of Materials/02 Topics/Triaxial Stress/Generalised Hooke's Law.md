@@ -1,11 +1,11 @@
 ---
 tags: [som, triaxial, not-examined]
-part: 7
+week: 10
 aliases: [Triaxial Hooke's law, Bulk modulus, Volumetric strain]
 ---
 # Generalised Hooke's law
 
-Part of [[Triaxial Stress MOC]] · [[SoM Part 07 - Triaxial Stress]] · L29 · **not examined**
+Part of [[Triaxial Stress MOC]] · [[SoM Week 10 - Triaxial Stress]] · L29 · **not examined**
 
 > [!key]
 > $$\varepsilon_x=\frac1E[\sigma_x-\nu(\sigma_y+\sigma_z)]\quad\text{(and cyclic)}$$

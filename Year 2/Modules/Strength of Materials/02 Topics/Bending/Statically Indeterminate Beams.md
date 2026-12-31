@@ -1,11 +1,11 @@
 ---
 tags: [som, bending, indeterminate, method, exam]
-part: 5
+week: 8
 aliases: [Propped cantilever, Redundant reaction, Fixed-fixed beam]
 ---
 # Statically indeterminate beams
 
-Part of [[Bending MOC]] · [[SoM Part 05 - Bending]] · L24–L25
+Part of [[Bending MOC]] · [[SoM Week 08 - Castigliano and Buckling]] · L24–L25
 
 > [!key] Same three ingredients
 > equilibrium + **compatibility** (deflection or slope known at the extra support) + load–deflection relation

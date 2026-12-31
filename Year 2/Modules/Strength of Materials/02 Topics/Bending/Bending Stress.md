@@ -1,11 +1,11 @@
 ---
 tags: [som, bending, method, exam]
-part: 5
+week: 7
 aliases: [Flexure formula, Neutral axis, Section modulus]
 ---
 # Bending stress
 
-Part of [[Bending MOC]] · [[SoM Part 05 - Bending]] · L20
+Part of [[Bending MOC]] · [[SoM Week 07 - Bending Stress and Deflection]] · L20
 
 > [!key] Flexure formula
 > $$\frac1\rho=\frac M{EI_z},\qquad\sigma=\frac{My}{I_z},\qquad\sigma_{max}=\frac{\lvert M\rvert\,y_{max}}{I_z}=\frac{\lvert M\rvert}S,\qquad S=\frac{I_z}{y_{max}}$$

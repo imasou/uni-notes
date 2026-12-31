@@ -12,7 +12,7 @@ An [Obsidian](https://obsidian.md) vault of university study notes, organised by
     └── Modules/
         ├── Mathematics 2/         Engineering Mathematics 2
         │   ├── 00 … Home.md       Module home: course map, weekly schedule, topic index
-        │   ├── 01 Weeks/          One note per teaching week
+        │   ├── 01 Weeks/          One note per week
         │   ├── 02 Topics/         One note per concept, grouped by area
         │   ├── 03 Formula Sheets/ Summaries of the exam formula sheets and tables
         │   ├── 04 Exam Prep/      Exam structure, checklist and worked solutions

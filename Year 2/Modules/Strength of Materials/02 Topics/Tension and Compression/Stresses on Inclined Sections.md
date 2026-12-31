@@ -1,11 +1,11 @@
 ---
 tags: [som, axial, exam]
-part: 3
+week: 4
 aliases: [Inclined section]
 ---
 # Stresses on inclined sections
 
-Part of [[Tension and Compression MOC]] · [[SoM Part 03 - Tension and Compression]] · L8
+Part of [[Tension and Compression MOC]] · [[SoM Week 04 - Indeterminate Bars and Impact]] · L8
 
 > [!key] Bar with axial stress $\sigma_x$, section inclined at $\phi$ to the cross-section
 > $$\sigma_\phi=\sigma_x\cos^2\phi=\frac{\sigma_x}2(1+\cos2\phi),\qquad\lvert\tau_\phi\rvert=\frac{\sigma_x}2\sin2\phi$$
