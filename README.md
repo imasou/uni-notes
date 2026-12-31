@@ -42,7 +42,7 @@ Stress, strain and Hooke's law, plane stress and strain transformation, tension 
 2. In Obsidian, choose **Open folder as vault** and select the repository root.
 3. Start from `Year 2/Year 2.md`, which links to each module's home note.
 
-Notes use Obsidian-flavoured Markdown: `[[wiki-links]]`, callouts, LaTeX maths (`$…$`, `$$…$$`) and Mermaid diagrams. They also render on GitHub, although wiki-links are not clickable there.
+Notes use Obsidian-flavoured Markdown: `[[wiki-links]]`, callouts, LaTeX maths (`$…$`, `$$…$$`) and Mermaid diagrams. Read them in Obsidian. GitHub shows most of the text, but wiki-links are not clickable there, some maths is garbled (for example `\,` appears as a comma and `\{ \}` braces disappear) and custom callouts, including hidden solutions, show as plain text.
 
 ## Source PDFs
 

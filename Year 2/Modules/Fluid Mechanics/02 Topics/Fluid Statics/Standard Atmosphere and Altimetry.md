@@ -14,7 +14,7 @@ The International Standard Atmosphere (ISA) is an agreed model atmosphere used f
 | Sea-level pressure $P_{SL}$ | $1.01325\times10^5$ Pa |
 | Sea-level temperature $T_{SL}$ | 288.15 K (15 °C) |
 | Lapse rate $L$ | 6.5 K/km up to 11 km (troposphere) |
-| Above 11 km (stratosphere) | constant 216.5 K |
+| Above 11 km (stratosphere) | constant 216.65 K (the slides round to 216.5 K) |
 
 > [!key] Troposphere
 > $$T=T_{SL}-Lz,\qquad \frac{P}{P_{SL}}=\left(1-\frac{Lz}{T_{SL}}\right)^{g/(LR)},\qquad \frac{g}{LR}=\frac{9.81}{0.0065\times287}=5.26$$

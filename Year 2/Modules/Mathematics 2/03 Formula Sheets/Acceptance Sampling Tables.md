@@ -8,7 +8,7 @@ Part of [[Maths 2 Formula Sheet]] · original: [[Acceptance_Sampling_Tables.pdf]
 ![[Acceptance_Sampling_Tables.pdf]]
 
 ## What's in it
-Two tables (D. H. Robinson, 1997):
+Two tables:
 - $\alpha=0.05,\ \beta=0.05$
 - $\alpha=0.1,\ \beta=0.1$
 

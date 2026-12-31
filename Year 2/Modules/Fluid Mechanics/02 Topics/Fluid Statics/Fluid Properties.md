@@ -23,6 +23,7 @@ Part of [[Fluid Statics MOC]] · [[Fluids Week 01 - Properties and Statics]] · 
 - Newton's law of viscosity: $\tau=\mu\,\dfrac{du}{dy}$.
 - Gas viscosity **rises** with temperature (more molecular collisions). For air:
 $$\mu=1.48\times10^{-6}\,\frac{T^{1.5}}{T+100.4}\quad(T\text{ in K})$$
+  This is the form on the course formula sheet. The usual Sutherland constants are $1.458\times10^{-6}$ and $110.4$, which give $\mu\approx1.81\times10^{-5}$ at 20 °C, about 4% lower.
 - Liquid viscosity is set by cohesion and usually **falls** as temperature rises.
 
 **Continuum assumption:** properties vary continuously in space. It holds because even $10^{-9}$ mm³ of air contains about $3\times10^7$ molecules.

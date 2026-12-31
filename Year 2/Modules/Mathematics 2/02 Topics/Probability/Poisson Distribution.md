@@ -21,12 +21,12 @@ $$E[X]=\operatorname{Var}(X)=\lambda$$
 | Situation | Poisson? | Why |
 |---|---|---|
 | Duds found testing 4 components | ✗ | Binomial (fixed $n=4$) |
-| Heart attacks in Brighton per year | ✓ | many people, independent, rare |
+| Heart attacks in a city per year | ✓ | many people, independent, rare |
 | Planes landing at Heathrow 8–9am | ✗ | scheduled, spaced deliberately |
 | Punctures on the M1 per year | ✓ (mostly) | but broken glass in one lane → not independent |
 | People flooded out in July | ✗ | each flood hits many homes at once |
-| Trains arriving at Falmer per hour | ✗ | timetabled |
-| Lottery winners living in Brighton per year | ✓ | random events in a fixed interval |
+| Trains arriving at a station per hour | ✗ | timetabled |
+| Lottery winners living in a town per year | ✓ | random events in a fixed interval |
 | Days between solar eclipses | ✗ | not random; and a time, not a count |
 | Days until a component fails | ✗ | a time → Exponential |
 
