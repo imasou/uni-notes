@@ -7,7 +7,7 @@ aliases: [Strength of Materials, PAAOSoM, Principles and Applications of Strengt
 2026/27, Term 1 · Assessment: 2-hour closed-book exam (73%) + three labs (27%). See [[SoM Exam Structure]].
 
 > [!tip] How this module is organised
-> - **By part** → [[SoM Part 01 - Fundamentals|01 Weeks]]: what each lecture covered. The lectures are grouped in parts because the course files are, and only some parts have a week number.
+> - **By week** → [[SoM Week 01 - Forces and Stress|01 Weeks]]: the content of each week. The split evens out the load for revision and is not the official lecture timetable.
 > - **By topic** → [[SoM Fundamentals MOC|02 Topics]]: one concept per note, with formulas, method and worked examples
 > - **Formula sheet** → [[SoM Formula Sheet|03 Formula Sheets]]: what you get in the exam and what you must know
 > - **Exam prep** → [[SoM Exam Structure|04 Exam Prep]]: checklist and mixed problems
@@ -31,18 +31,21 @@ flowchart LR
   D --> L[Triaxial stress]
 ```
 
-## Parts
+## Weeks
 
-| Part | Week | Lectures | Topic | Note |
-|---|---|---|---|---|
-| 1 | 1 | L1–L3 | statics, stress, strain, Hooke, factor of safety | [[SoM Part 01 - Fundamentals]] |
-| 2 | – | L4–L7 | stress and strain transformation, principal stresses, rosettes | [[SoM Part 02 - Plane Stress and Strain]] |
-| 3 | 3–4 | L8–L13 | axial bars, thermal, impact, plastic, thin vessels | [[SoM Part 03 - Tension and Compression]] |
-| 4 | – | L14–L17 | shafts, twist, power (L17: mid-term revision) | [[SoM Part 04 - Torsion]] |
-| 5 | – | L18–L25 | diagrams, stress, deflection, Castigliano, indeterminate beams | [[SoM Part 05 - Bending]] |
-| 6 | 8 | L26–L28 | Euler, end conditions, slenderness | [[SoM Part 06 - Buckling]] |
-| 7 | – | L29–L31 | thick cylinders, rotating discs (not examined) | [[SoM Part 07 - Triaxial Stress]] |
-| 8 | – | L32–L33 | revision | [[SoM Part 08 - Final Revision]] |
+| Week | Lectures | Topic | Note |
+|---|---|---|---|
+| 1 | L1–L2 | statics, internal forces, stress, direct shear | [[SoM Week 01 - Forces and Stress]] |
+| 2 | L3–L5 | strain, Hooke, factor of safety, principal stresses | [[SoM Week 02 - Strain and Principal Stresses]] |
+| 3 | L6–L8 | strain transformation, rosettes, axial bars | [[SoM Week 03 - Strain Gauges and Axial Bars]] |
+| 4 | L8–L11 | indeterminate bars, thermal stress, impact | [[SoM Week 04 - Indeterminate Bars and Impact]] |
+| 5 | L12–L16 | limit load, thin vessels, torsion, twist | [[SoM Week 05 - Limit Load, Vessels and Torsion]] |
+| 6 | L15–L19 | power, indeterminate shafts, area properties, V and M diagrams | [[SoM Week 06 - Power, Shafts and Beam Diagrams]] |
+| 7 | L20–L22, L25 | bending and shear stress, deflection, superposition | [[SoM Week 07 - Bending Stress and Deflection]] |
+| 8 | L23–L27 | Castigliano, indeterminate beams, Euler, end conditions | [[SoM Week 08 - Castigliano and Buckling]] |
+| 9 | L28 | slenderness and column design | [[SoM Week 09 - Buckling Design]] |
+| 10 | L29–L31 | thick cylinders, rotating discs (not examined) | [[SoM Week 10 - Triaxial Stress]] |
+| 11 | L32–L33 | revision | [[SoM Week 11 - Final Revision]] |
 
 ## Topic index
 

@@ -5,7 +5,7 @@ tags: [moc, som-y2, buckling]
 
 ← [[00 Strength of Materials Home]]
 
-Lectures: [[SoM Part 06 - Buckling]]
+Weeks: [[SoM Week 08 - Castigliano and Buckling]] · [[SoM Week 09 - Buckling Design]]
 
 ```mermaid
 flowchart TD

@@ -1,11 +1,11 @@
 ---
 tags: [som, fundamentals, definitions]
-part: 1
+week: 1
 aliases: [Normal stress, Shear stress, Complementary shear stress]
 ---
 # Stress
 
-Part of [[SoM Fundamentals MOC]] · [[SoM Part 01 - Fundamentals]] · L2
+Part of [[SoM Fundamentals MOC]] · [[SoM Week 01 - Forces and Stress]] · L2
 
 > [!key] Force per unit area at a point
 > $$\sigma=\lim_{\Delta A\to0}\frac{\Delta F_n}{\Delta A}\ \text{(normal)},\qquad\tau=\lim_{\Delta A\to0}\frac{\Delta F_t}{\Delta A}\ \text{(shear)}$$

@@ -1,11 +1,11 @@
 ---
 tags: [som, bending, method, exam]
-part: 5
+week: 7
 aliases: [Transverse shear stress, Combined bending and shear]
 ---
 # Shear stress in beams
 
-Part of [[Bending MOC]] · [[SoM Part 05 - Bending]] · L21
+Part of [[Bending MOC]] · [[SoM Week 07 - Bending Stress and Deflection]] · L21
 
 > [!key]
 > $$\tau=\frac{VQ_z}{I_zb}$$

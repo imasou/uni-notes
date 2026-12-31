@@ -1,11 +1,11 @@
 ---
 tags: [som, bending, energy, method, exam]
-part: 5
+week: 8
 aliases: [Strain energy, Castigliano, Fictitious force]
 ---
 # Castigliano's theorem
 
-Part of [[Bending MOC]] · [[SoM Part 05 - Bending]] · L23
+Part of [[Bending MOC]] · [[SoM Week 08 - Castigliano and Buckling]] · L23
 
 > [!key]
 > $$\delta_i=\frac{\partial U}{\partial F_i},\qquad\varphi_i=\frac{\partial U}{\partial M_i}$$

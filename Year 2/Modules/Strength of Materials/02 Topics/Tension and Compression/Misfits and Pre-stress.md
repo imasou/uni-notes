@@ -1,11 +1,11 @@
 ---
 tags: [som, axial, indeterminate, method, exam]
-part: 3
+week: 4
 aliases: [Misfit, Bolt and tube, Pre-stress]
 ---
 # Misfits and pre-stress
 
-Part of [[Tension and Compression MOC]] · [[SoM Part 03 - Tension and Compression]] · L9
+Part of [[Tension and Compression MOC]] · [[SoM Week 04 - Indeterminate Bars and Impact]] · L9
 
 In an indeterminate structure, a part of the wrong length creates stress with no external load. In a determinate structure it does not.
 

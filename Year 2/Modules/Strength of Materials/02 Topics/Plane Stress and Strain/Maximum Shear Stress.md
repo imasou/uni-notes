@@ -1,11 +1,11 @@
 ---
 tags: [som, plane-stress, method, exam]
-part: 2
+week: 2
 aliases: [Maximum in-plane shear stress]
 ---
 # Maximum shear stress
 
-Part of [[Plane Stress and Strain MOC]] · [[SoM Part 02 - Plane Stress and Strain]] · L5
+Part of [[Plane Stress and Strain MOC]] · [[SoM Week 02 - Strain and Principal Stresses]] · L5
 
 > [!key] In-plane maximum
 > $$\tau_{max,min}=\pm\sqrt{\left(\frac{\sigma_x-\sigma_y}2\right)^2+\tau_{xy}^2}=\pm\frac{\sigma_1-\sigma_2}2,\qquad\phi_s=\phi_p\pm45°$$

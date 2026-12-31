@@ -22,10 +22,23 @@ $$\begin{aligned} sX - 1 &= Y \\ sY - 0 &= X \end{aligned}
 Cramer: $X=\dfrac{\begin{vmatrix}1&-1\\0&s\end{vmatrix}}{s^2-1}=\dfrac{s}{s^2-1}$, $Y=\dfrac{\begin{vmatrix}s&1\\-1&0\end{vmatrix}}{s^2-1}=\dfrac{1}{s^2-1}$.
 Partial fractions: $X=\tfrac12\left(\tfrac1{s-1}+\tfrac1{s+1}\right)$, $Y=\tfrac12\left(\tfrac1{s-1}-\tfrac1{s+1}\right)$ ⇒ $\boxed{x=\cosh t,\ y=\sinh t}$.
 
-Lecture Task 1(b) (answer on slides): $x = e^{3t}(2\cos3t+2\sin3t)$-type solutions — complex roots of $\Delta$ give $e^{\alpha t}\cos/\sin$ terms. Task 2 (coupled 2nd-order pair with $\sin t$, $\cos t$ forcing) needs **both** ICs for each unknown.
+## Worked example with complex roots (lecture Task 1b)
+$x'=4x-2y,\ y'=5x+2y$, with $x(0)=2,\ y(0)=-2$.
+$$\begin{pmatrix}s-4 & 2\\ -5 & s-2\end{pmatrix}\begin{pmatrix}X\\Y\end{pmatrix}=\begin{pmatrix}2\\-2\end{pmatrix},\quad \Delta=s^2-6s+18=(s-3)^2+9.$$
+Cramer: $X=\dfrac{2s}{\Delta}=\dfrac{2(s-3)+6}{(s-3)^2+9}$, $Y=\dfrac{18-2s}{\Delta}=\dfrac{-2(s-3)+12}{(s-3)^2+9}$.
+Invert with the first shift theorem:
+$$\boxed{x=e^{3t}(2\cos3t+2\sin3t),\quad y=e^{3t}(-2\cos3t+4\sin3t)}.$$
+
+Task 2 (coupled 2nd-order pair with $\sin t$, $\cos t$ forcing) needs **both** ICs for each unknown.
 
 ## Coupled circuit (L9)
-Step input of height 100 V: $V(s)=100/s$. Transforming the two loop equations with $i_1(0)=i_2(0)=0$, solving for $I_1, I_2$ and inverting gives currents that both tend to the **steady state 500** as $t\to\infty$ (check with the final-value idea: $\lim_{s\to0}sI(s)$).
+Two loops with $L_1=0.8$ H, $L_2=1$ H, $R_1=1.4\,\Omega$, $R_2=1\,\Omega$, a 100 V step and $i_1(0)=i_2(0)=0$:
+$$\begin{aligned}0.8\,i_1'+1.4\,i_1+(i_1-i_2)&=100\\ i_2'+(i_2-i_1)&=0\end{aligned}$$
+Divide the first by 0.8 and transform:
+$$\begin{aligned}(s+3)I_1-1.25I_2&=\frac{125}{s}\\ -I_1+(s+1)I_2&=0\end{aligned}\qquad \Delta=(s+\tfrac12)(s+\tfrac72)$$
+so $I_1=\dfrac{125(s+1)}{s\Delta}$ and $I_2=\dfrac{125}{s\Delta}$. Partial fractions give
+$$i_1=\frac{500}{7}-\frac{125}{3}e^{-t/2}-\frac{625}{21}e^{-7t/2},\qquad i_2=\frac{500}{7}-\frac{250}{3}e^{-t/2}+\frac{250}{21}e^{-7t/2}.$$
+Both currents tend to the **steady state $500/7\approx71.4$ A** (check: $\lim_{s\to0}sI(s)$).
 
 ## Coupled masses (second order)
 Two masses and springs give two coupled 2nd-order ODEs. After transforming and Cramer, partial fractions in $s^2$ give terms like $\dfrac{s}{s^2+2}$ and $\dfrac{\sqrt6}{s^2+6}$, so

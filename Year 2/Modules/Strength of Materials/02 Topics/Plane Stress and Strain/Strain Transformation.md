@@ -1,11 +1,11 @@
 ---
 tags: [som, plane-strain, method, exam]
-part: 2
+week: 3
 aliases: [Principal strains, Plane strain, Maximum shear strain]
 ---
 # Strain transformation
 
-Part of [[Plane Stress and Strain MOC]] · [[SoM Part 02 - Plane Stress and Strain]] · L7
+Part of [[Plane Stress and Strain MOC]] · [[SoM Week 03 - Strain Gauges and Axial Bars]] · L7
 
 > [!key] Same equations, with $\gamma/2$
 > $$\varepsilon_n=\tfrac12(\varepsilon_x+\varepsilon_y)+\tfrac12(\varepsilon_x-\varepsilon_y)\cos2\phi+\frac{\gamma_{xy}}2\sin2\phi$$

@@ -1,11 +1,11 @@
 ---
 tags: [som, triaxial, not-examined]
-part: 7
+week: 10
 aliases: [Centrifugal stress, Flywheel]
 ---
 # Rotating discs
 
-Part of [[Triaxial Stress MOC]] · [[SoM Part 07 - Triaxial Stress]] · L31 · **not examined**
+Part of [[Triaxial Stress MOC]] · [[SoM Week 10 - Triaxial Stress]] · L31 · **not examined**
 
 > [!key] Uniform thickness, plane stress
 > $$\sigma_r=A-\frac B{r^2}-\frac{3+\nu}8\rho\omega^2r^2,\qquad\sigma_\theta=A+\frac B{r^2}-\frac{1+3\nu}8\rho\omega^2r^2$$

@@ -1,11 +1,11 @@
 ---
 tags: [som, buckling, method, exam]
-part: 6
+week: 8
 aliases: [Equivalent buckling length, Effective length]
 ---
 # Buckling length and end conditions
 
-Part of [[Buckling MOC]] · [[SoM Part 06 - Buckling]] · L27
+Part of [[Buckling MOC]] · [[SoM Week 08 - Castigliano and Buckling]] · L27
 
 > [!key]
 > $$P_{cr}=\frac{\pi^2EI_{min}}{\ell_b^2}$$

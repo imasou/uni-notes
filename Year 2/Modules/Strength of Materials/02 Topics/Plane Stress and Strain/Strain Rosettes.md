@@ -1,11 +1,11 @@
 ---
 tags: [som, plane-strain, measurement, method, exam]
-part: 2
+week: 3
 aliases: [Strain gauge, Rosette]
 ---
 # Strain rosettes
 
-Part of [[Plane Stress and Strain MOC]] · [[SoM Part 02 - Plane Stress and Strain]] · L7
+Part of [[Plane Stress and Strain MOC]] · [[SoM Week 03 - Strain Gauges and Axial Bars]] · L7
 
 A strain gauge measures only the **normal** strain along its own direction. Three gauges give three equations for $\varepsilon_x,\varepsilon_y,\gamma_{xy}$:
 $$\varepsilon_i=\varepsilon_x\cos^2\phi_i+\varepsilon_y\sin^2\phi_i+\gamma_{xy}\sin\phi_i\cos\phi_i$$

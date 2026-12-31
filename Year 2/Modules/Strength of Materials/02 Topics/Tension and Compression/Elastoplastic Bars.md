@@ -1,11 +1,11 @@
 ---
 tags: [som, axial, plasticity, method, exam]
-part: 3
+week: 5
 aliases: [Limit load, Plastic collapse, Residual stress]
 ---
 # Elastoplastic bars
 
-Part of [[Tension and Compression MOC]] · [[SoM Part 03 - Tension and Compression]] · L12
+Part of [[Tension and Compression MOC]] · [[SoM Week 05 - Limit Load, Vessels and Torsion]] · L12
 
 **Model:** stress rises along $E\varepsilon$ up to $\sigma_Y$, then stays at $\sigma_Y$ while strain grows (elastic–perfectly plastic).
 

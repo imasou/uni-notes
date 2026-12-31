@@ -8,7 +8,8 @@ aliases: [Separation, Adverse pressure gradient, Golf ball]
 Part of [[Boundary Layers MOC]] · [[Fluids Week 09 - Transition, Drag and Viscous Flows]] · L18
 
 > [!key] Pressure gradient decides
-> - $\dfrac{dp}{dx}\le0$ (**favourable** or zero): the flow accelerates and stays attached.
+> - $\dfrac{dp}{dx}<0$ (**favourable**): the flow accelerates and stays attached.
+> - $\dfrac{dp}{dx}=0$ (flat plate): no acceleration and no separation.
 > - $\dfrac{dp}{dx}>0$ (**adverse**): the flow slows. The slow fluid near the wall may stop and reverse, and the layer separates.
 
 At the separation point $\left.\dfrac{du}{dy}\right|_{wall}=0$, so $\tau_w=0$. Beyond it the flow near the wall runs backwards. An adverse gradient is necessary for separation but does not guarantee it.

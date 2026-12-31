@@ -1,11 +1,11 @@
 ---
 tags: [som, axial, energy, method, exam]
-part: 3
+week: 4
 aliases: [Impact factor, Dynamic loading, Strain energy (axial)]
 ---
 # Impact loading
 
-Part of [[Tension and Compression MOC]] · [[SoM Part 03 - Tension and Compression]] · L11
+Part of [[Tension and Compression MOC]] · [[SoM Week 04 - Indeterminate Bars and Impact]] · L11
 
 > [!key] Weight $P$ falling through $h$ onto a bar
 > Work done by the weight = strain energy stored: $P(h+\delta)=\dfrac{EA\delta^2}{2\ell}$, so

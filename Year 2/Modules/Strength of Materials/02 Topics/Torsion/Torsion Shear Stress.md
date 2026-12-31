@@ -1,11 +1,11 @@
 ---
 tags: [som, torsion, method, exam]
-part: 4
+week: 5
 aliases: [Polar moment of inertia, Torsion formula]
 ---
 # Torsion shear stress
 
-Part of [[Torsion MOC]] · [[SoM Part 04 - Torsion]] · L14
+Part of [[Torsion MOC]] · [[SoM Week 05 - Limit Load, Vessels and Torsion]] · L14
 
 > [!key] Results
 > $$\gamma=\rho\theta,\qquad\tau=\frac{T\rho}{I_p},\qquad\tau_{max}=\frac{Tr}{I_p}=\frac{16T}{\pi d^3}\ \text{(solid)}$$

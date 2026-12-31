@@ -1,6 +1,6 @@
 ---
 tags: [som, fundamentals, exam, reference]
-part: 1
+week: 1
 aliases: [Sign conventions]
 ---
 # Sign conventions

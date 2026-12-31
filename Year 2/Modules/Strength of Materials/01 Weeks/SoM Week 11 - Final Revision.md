@@ -1,10 +1,10 @@
 ---
 tags: [week, som-y2]
-part: 8
+week: 11
 ---
-# Part 8 — Final Revision
+# SoM Week 11 — Final Revision
 
-← [[SoM Part 07 - Triaxial Stress]]
+← [[SoM Week 10 - Triaxial Stress]]
 
 ## Lectures
 | Lecture | Content | Slides |

@@ -1,11 +1,11 @@
 ---
 tags: [som, torsion, indeterminate, method, exam]
-part: 4
+week: 6
 aliases: [Composite shaft, Shaft fixed at both ends]
 ---
 # Statically indeterminate shafts
 
-Part of [[Torsion MOC]] · [[SoM Part 04 - Torsion]] · L16
+Part of [[Torsion MOC]] · [[SoM Week 06 - Power, Shafts and Beam Diagrams]] · L16
 
 > [!key] Two standard types
 > | | Fixed at both ends (series) | Core + tube (parallel) |

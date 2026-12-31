@@ -1,11 +1,11 @@
 ---
 tags: [som, axial, thermal, method, exam]
-part: 3
+week: 4
 aliases: [Thermal expansion, Thermal strain, Bolt and sleeve]
 ---
 # Thermal stress
 
-Part of [[Tension and Compression MOC]] · [[SoM Part 03 - Tension and Compression]] · L10
+Part of [[Tension and Compression MOC]] · [[SoM Week 04 - Indeterminate Bars and Impact]] · L10
 
 > [!key] Free expansion plus elastic deformation
 > $$\delta=\frac{N\ell}{EA}+\alpha\,\Delta T\,\ell$$

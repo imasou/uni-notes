@@ -25,4 +25,5 @@ The PDFs are course material and are not in the repository. Put local copies in 
 | Lecture 12, same example | $T_{SL}=2881.5$ K, $R=2.87$ kJ/(kg K) | 288.15 K, 0.287 kJ/(kg K) |
 | Lecture 18, turbulent plate | $\delta^*=0.0428x/Re_x^{1/5}$, $H=1.16$ | about $0.048$ and $1.3$ ([[Flat Plate Boundary Layer]]) |
 | Example 10, handwritten | $M=1.23$, $p=1.19$ bar | $M=1.47$, $p=0.85$ bar ([[Isentropic Relations]]) |
+| Formula sheet, slides and notes, Sutherland viscosity | $1.48\times10^{-6}$, $100.4$ | usually $1.458\times10^{-6}$, $110.4$; keep the course values in the exam ([[Fluid Properties]]) |
 | Tutorial 2, question 3, handwritten | $-63.14°$ | $-63.43°$ ([[Stream Function]]) |

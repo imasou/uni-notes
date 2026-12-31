@@ -5,7 +5,7 @@ tags: [moc, som-y2, triaxial]
 
 ← [[00 Strength of Materials Home]]
 
-Lectures: [[SoM Part 07 - Triaxial Stress]]
+Weeks: [[SoM Week 10 - Triaxial Stress]]
 
 > [!warning] Not examined
 > This topic is taught but is not on the exam, and its formulae are not on the formula sheet. Revise it last.

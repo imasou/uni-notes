@@ -131,7 +131,7 @@ A circular valve 2 m in diameter sits in the side of a reservoir with its lowest
 ## Extra example: wind tunnel boundary layer
 A working section is 5 m long, 1 m high and 2 m wide, with 40 m/s air ($\rho=1.2$, $\nu=1.45\times10^{-5}$ m²/s). The wall layers are turbulent and start effectively 0.3 m upstream. Find the shear force on the walls and the loss of effective area.
 > [!success]- Solution
-> The wall perimeter is 6 m, with $c_f=0.0595Re_x^{-1/5}$ and $\delta^*=0.0479x\,Re_x^{-1/5}$.
+> The wall perimeter is 6 m, with $c_f=0.0595Re_x^{-1/5}$ and $\delta^*=0.0479x\,Re_x^{-1/5}$. The tutorial uses 0.0595; the formula sheet gives 0.0592.
 > $$F=6\times\tfrac12\rho U^2\int_{0.3}^{5.3}c_f\,dx=\boxed{75\text{ N}}$$
 > $\delta^*$ grows from 0.94 mm to 9.36 mm, an increase of 8.42 mm on every wall.
 > Effective area $=(1-2\times0.00842)(2-2\times0.00842)=1.95$ m², a reduction of about $\boxed{2.5\%}$.

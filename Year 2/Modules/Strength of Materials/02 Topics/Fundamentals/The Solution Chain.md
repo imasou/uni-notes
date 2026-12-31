@@ -1,11 +1,11 @@
 ---
 tags: [som, fundamentals, method, exam]
-part: 1
+week: 1
 aliases: [Solution chain]
 ---
 # The solution chain
 
-Part of [[SoM Fundamentals MOC]] · [[SoM Part 01 - Fundamentals]] · L1
+Part of [[SoM Fundamentals MOC]] · [[SoM Week 01 - Forces and Stress]] · L1
 
 > [!key] Every problem follows the same path
 > loads → **reactions** → **internal forces** → **stresses** → **strains** → **deformations**

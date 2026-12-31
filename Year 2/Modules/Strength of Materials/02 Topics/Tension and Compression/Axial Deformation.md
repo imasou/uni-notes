@@ -1,11 +1,11 @@
 ---
 tags: [som, axial, method, exam]
-part: 3
+week: 3
 aliases: [Axial force diagram, Bar elongation, Self-weight]
 ---
 # Axial deformation
 
-Part of [[Tension and Compression MOC]] · [[SoM Part 03 - Tension and Compression]] · L8
+Part of [[Tension and Compression MOC]] · [[SoM Week 03 - Strain Gauges and Axial Bars]] · L8
 
 > [!key] Elongation
 > $$\sigma=\frac NA,\qquad\delta=\frac{N\ell}{EA}\ \text{(uniform)},\qquad\delta=\sum_i\frac{N_i\ell_i}{E_iA_i},\qquad\delta=\int_0^\ell\frac{N(x)}{EA(x)}\,dx$$

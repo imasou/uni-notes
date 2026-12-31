@@ -40,3 +40,8 @@ HELM (Helping Engineers Learn Mathematics) sections the lectures follow. Each ha
 | [[ProbPP6.pdf]] | Confidence intervals |
 | [[ProbPP8 (4).pdf]] | Acceptance sampling and reliability |
 | [[Summary of Probability Relations.pdf]] · [[Bayes_theorem.pdf]] | Handwritten summaries |
+
+## Corrections to the sources
+| Where | Printed | Should be |
+|---|---|---|
+| L8 slides, system Task 1(b), initial conditions | does not match the printed answer | $x(0)=2$, $y(0)=-2$ ([[Systems of ODEs]]) |

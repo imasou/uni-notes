@@ -1,11 +1,11 @@
 ---
 tags: [som, buckling, method, exam]
-part: 6
+week: 9
 aliases: [Buckling factor of safety, Column design]
 ---
 # Buckling design
 
-Part of [[Buckling MOC]] · [[SoM Part 06 - Buckling]] · L28
+Part of [[Buckling MOC]] · [[SoM Week 09 - Buckling Design]] · L28
 
 > [!key]
 > $$n=\frac{P_{cr}}{P_{allow}},\qquad\sigma_{allow}=\frac{\sigma_{cr}}n$$

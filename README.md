@@ -12,7 +12,7 @@ An [Obsidian](https://obsidian.md) vault of university study notes, organised by
     └── Modules/
         ├── Mathematics 2/         Engineering Mathematics 2
         │   ├── 00 … Home.md       Module home: course map, weekly schedule, topic index
-        │   ├── 01 Weeks/          One note per teaching week
+        │   ├── 01 Weeks/          One note per week
         │   ├── 02 Topics/         One note per concept, grouped by area
         │   ├── 03 Formula Sheets/ Summaries of the exam formula sheets and tables
         │   ├── 04 Exam Prep/      Exam structure, checklist and worked solutions
@@ -42,7 +42,7 @@ Stress, strain and Hooke's law, plane stress and strain transformation, tension 
 2. In Obsidian, choose **Open folder as vault** and select the repository root.
 3. Start from `Year 2/Year 2.md`, which links to each module's home note.
 
-Notes use Obsidian-flavoured Markdown: `[[wiki-links]]`, callouts, LaTeX maths (`$…$`, `$$…$$`) and Mermaid diagrams. They also render on GitHub, although wiki-links are not clickable there.
+Notes use Obsidian-flavoured Markdown: `[[wiki-links]]`, callouts, LaTeX maths (`$…$`, `$$…$$`) and Mermaid diagrams. Read them in Obsidian. GitHub shows most of the text, but wiki-links are not clickable there, some maths is garbled (for example `\,` appears as a comma and `\{ \}` braces disappear) and custom callouts, including hidden solutions, show as plain text.
 
 ## Source PDFs
 

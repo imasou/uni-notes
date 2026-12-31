@@ -1,11 +1,11 @@
 ---
 tags: [som, bending, deflection, reference, exam]
-part: 5
+week: 7
 aliases: [Standard deflections, Superposition method]
 ---
 # Superposition and standard deflections
 
-Part of [[Bending MOC]] · [[SoM Part 05 - Bending]] · L22, L25
+Part of [[Bending MOC]] · [[SoM Week 07 - Bending Stress and Deflection]] · L22, L25
 
 > [!key] On the formula sheet (magnitudes)
 > | Beam and load | Deflection | Slope |

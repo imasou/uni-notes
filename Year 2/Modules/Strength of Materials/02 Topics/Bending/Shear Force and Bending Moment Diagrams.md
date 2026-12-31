@@ -1,11 +1,11 @@
 ---
 tags: [som, bending, method, exam]
-part: 5
+week: 6
 aliases: [SFD, BMD, Bending moment, Shear force]
 ---
 # Shear force and bending moment diagrams
 
-Part of [[Bending MOC]] · [[SoM Part 05 - Bending]] · L19
+Part of [[Bending MOC]] · [[SoM Week 06 - Power, Shafts and Beam Diagrams]] · L19
 
 > [!key] Rules ($w$ downwards positive)
 > $$\frac{dV}{dx}=-w,\qquad\frac{dM}{dx}=V,\qquad\frac{d^2M}{dx^2}=-w$$

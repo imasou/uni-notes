@@ -1,11 +1,11 @@
 ---
 tags: [som, buckling, method, exam]
-part: 6
+week: 9
 aliases: [Slenderness ratio, Critical stress, Intermediate column]
 ---
 # Slenderness and plastic buckling
 
-Part of [[Buckling MOC]] · [[SoM Part 06 - Buckling]] · L28
+Part of [[Buckling MOC]] · [[SoM Week 09 - Buckling Design]] · L28
 
 > [!key]
 > $$r_g=\sqrt{\frac IA},\qquad\lambda=\frac{\ell_b}{r_g},\qquad\sigma_{cr}=\frac{P_{cr}}A=\frac{\pi^2E}{\lambda^2},\qquad\lambda_0=\pi\sqrt{\frac E{\sigma_p}}$$

@@ -1,11 +1,11 @@
 ---
 tags: [som, bending, method, exam]
-part: 5
+week: 6
 aliases: [Centroid, Moment of inertia, Second moment of area, Parallel axis theorem, Radius of gyration]
 ---
 # Area properties
 
-Part of [[Bending MOC]] · [[SoM Part 05 - Bending]] · L18
+Part of [[Bending MOC]] · [[SoM Week 06 - Power, Shafts and Beam Diagrams]] · L18
 
 > [!key] Definitions
 > $$Q_x=\int y\,dA,\qquad y_C=\frac{Q_x}A=\frac{\sum A_iy_{Ci}}{\sum A_i},\qquad I_x=\int y^2\,dA,\qquad r_g=\sqrt{\frac IA}$$

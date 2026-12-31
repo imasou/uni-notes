@@ -5,7 +5,7 @@ tags: [moc, som-y2, fundamentals]
 
 ← [[00 Strength of Materials Home]]
 
-Lectures: [[SoM Part 01 - Fundamentals]]
+Weeks: [[SoM Week 01 - Forces and Stress]] · [[SoM Week 02 - Strain and Principal Stresses]]
 
 ```mermaid
 flowchart LR

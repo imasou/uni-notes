@@ -5,7 +5,7 @@ tags: [moc, som-y2, bending]
 
 ← [[00 Strength of Materials Home]]
 
-Lectures: [[SoM Part 05 - Bending]]
+Weeks: [[SoM Week 06 - Power, Shafts and Beam Diagrams]] · [[SoM Week 07 - Bending Stress and Deflection]] · [[SoM Week 08 - Castigliano and Buckling]]
 
 ```mermaid
 flowchart TD

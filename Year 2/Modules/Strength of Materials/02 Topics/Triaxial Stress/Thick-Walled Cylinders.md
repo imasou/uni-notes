@@ -1,11 +1,11 @@
 ---
 tags: [som, triaxial, pressure-vessels, not-examined]
-part: 7
+week: 10
 aliases: [Lamé equations, Thick cylinder]
 ---
 # Thick-walled cylinders
 
-Part of [[Triaxial Stress MOC]] · [[SoM Part 07 - Triaxial Stress]] · L30 · **not examined**
+Part of [[Triaxial Stress MOC]] · [[SoM Week 10 - Triaxial Stress]] · L30 · **not examined**
 
 > [!key] Lamé's solution
 > $$\sigma_r=A-\frac B{r^2},\qquad\sigma_\theta=A+\frac B{r^2}$$
