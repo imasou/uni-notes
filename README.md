@@ -48,6 +48,12 @@ Notes use Obsidian-flavoured Markdown: `[[wiki-links]]`, callouts, LaTeX maths (
 
 Lecture slides, HELM workbooks and formula sheets are copyrighted course materials, so they are excluded from the repository (`*.pdf` in `.gitignore`). Notes still link to them by file name. To restore those links locally, place the PDFs in the module's `05 Sources/` folder (any subfolder works, as Obsidian resolves links by file name). Each module's sources note lists or points to the file names its links expect.
 
+## Licence
+
+The original notes in this repository are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence](LICENSE) (CC BY-NC-SA 4.0).
+
+The licence covers the original notes only. Course PDFs (lecture slides, HELM workbooks and formula sheets) and any wording, figures or other material quoted or reproduced from them remain under their owners' copyright. See [Source PDFs](#source-pdfs).
+
 ## Adding a module or year
 
 Create `Year N/Modules/<Module>/` with its own home note, and list it in the year's index note. Note names must be unique across the vault, so prefix generic ones with the module (for example `Fluids Exam Checklist`).
